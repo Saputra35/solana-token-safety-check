@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Solana Token Safety Check architecture</title>
+<desc id="d">Browser sends a mint address to a Node server. The server calls CoinGecko onchain APIs with a server-only key and Solana RPC, then returns a transparent safety score.</desc>
+<rect width="1200" height="560" fill="#0b1220"/>
+<style>.box{fill:#16233c;stroke:#263650;stroke-width:2}.h{font:700 30px sans-serif;fill:#f4f7fb}.p{font:21px sans-serif;fill:#a9b7cc}.a{stroke:#14f195;stroke-width:4;fill:none;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#14f195"/></marker></defs>
+<text x="60" y="70" class="h">Solana Token Safety Check</text>
+<rect x="60" y="150" width="260" height="150" rx="18" class="box"/>
+<text x="90" y="205" class="h">Browser</text><text x="90" y="245" class="p">Paste mint address</text><text x="90" y="275" class="p">No wallet / no signing</text>
+<rect x="470" y="150" width="300" height="150" rx="18" class="box"/>
+<text x="500" y="205" class="h">Node server</text><text x="500" y="245" class="p">Validate · cache · score</text><text x="500" y="275" class="p">API key stays server-side</text>
+<rect x="900" y="90" width="250" height="130" rx="18" class="box"/>
+<text x="925" y="140" class="h">CoinGecko</text><text x="925" y="178" class="p">Token data · info</text><text x="925" y="205" class="p">Top holders</text>
+<rect x="900" y="300" width="250" height="130" rx="18" class="box"/>
+<text x="925" y="350" class="h">Solana RPC</text><text x="925" y="388" class="p">Mint / freeze authority</text><text x="925" y="415" class="p">Supply · largest accounts</text>
+<path d="M320 225H455" class="a"/><path d="M770 190H885" class="a"/><path d="M770 270H885" class="a"/>
+<text x="60" y="500" class="p">Transparent factors + data coverage. Missing data is shown as unknown — never invented.</text>
+</svg>

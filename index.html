@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solana Token Safety Check — understand a token before you ape</title>
+  <meta name="description" content="Paste a Solana mint address and get plain-language safety signals from CoinGecko onchain data and live Solana RPC checks.">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%2314f195'/%3E%3Cpath d='M30 52l14 14 26-30' stroke='%230b1220' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#checker">Skip to checker</a>
+  <header class="hero">
+    <nav aria-label="Main">
+      <span class="brand"><span class="brand-mark" aria-hidden="true">✓</span> Token Safety Check</span>
+      <span class="pill">Solana · CoinGecko data</span>
+    </nav>
+    <h1>Before you buy a Solana token,<br><span>check what can hurt you.</span></h1>
+    <p class="lede">Paste a mint address. We translate mint/freeze authority, DEX liquidity, holder concentration, and market activity into one transparent score — with every reason shown.</p>
+    <form id="checker" class="checker" novalidate>
+      <label for="mint">Solana mint address</label>
+      <div class="input-row">
+        <input id="mint" name="mint" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+               placeholder="e.g. EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+               aria-describedby="hint form-error">
+        <button id="submit" type="submit">Check token</button>
+      </div>
+      <p id="hint" class="hint">No wallet connection. No signing. Read-only checks.</p>
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <div class="examples" aria-label="Example tokens">
+        <span>Try:</span>
+        <button type="button" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+        <button type="button" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+        <button type="button" data-mint="So11111111111111111111111111111111111111112">Wrapped SOL</button>
+      </div>
+    </form>
+  </header>
+
+  <main>
+    <section id="status" class="status" aria-live="polite" hidden></section>
+    <section id="result" hidden></section>
+
+    <section class="how" aria-labelledby="how-title">
+      <h2 id="how-title">How the score works</h2>
+      <div class="cards">
+        <article><h3>1. Onchain control</h3><p>Live Solana RPC reads check whether mint and freeze authority still exist. If they do, someone may create more tokens or freeze accounts.</p></article>
+        <article><h3>2. Market depth</h3><p>CoinGecko onchain data adds price, 24h change, volume, total DEX reserve liquidity, top pools, GT Score, and holder distribution.</p></article>
+        <article><h3>3. No black box</h3><p>Every factor shows its points and reason. Missing data lowers coverage instead of being guessed. A high score never guarantees safety.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Market data by <a href="https://www.coingecko.com" rel="noopener">CoinGecko</a> · Onchain reads via Solana RPC · Educational signals only, not financial advice.</p>
+  </footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>

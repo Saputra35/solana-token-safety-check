@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: solana-token-safety-check
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_PLAN
+        value: analyst
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
