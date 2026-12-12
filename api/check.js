@@ -30,3 +30,4 @@ export default async function handler(req, res) {
     disclaimer: 'Educational risk signals only — not financial advice and not a guarantee that a token is safe.',
   });
 }
+2
