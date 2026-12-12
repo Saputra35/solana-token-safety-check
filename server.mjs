@@ -2,8 +2,8 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseSolanaAddress, scoreToken } from './src/lib.mjs';
-import { fetchCoinGecko, fetchSolana } from './src/services.mjs';
+import { parseSolanaAddress, scoreToken } from './lib.mjs';
+import { fetchCoinGecko, fetchSolana } from './services.mjs';
 
 // Minimal .env loader (no dependency). Real environment variables win.
 try {
@@ -16,7 +16,7 @@ try {
   }
 } catch { /* .env is optional */ }
 
-const root = fileURLToPath(new URL('./public/', import.meta.url));
+const root = fileURLToPath(new URL('./', import.meta.url));
 const port = Number(process.env.PORT || 4173);
 const cache = new Map();
 const CACHE_MS = 60_000;

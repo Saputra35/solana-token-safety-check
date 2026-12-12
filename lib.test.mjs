@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {
   parseSolanaAddress, scoreToken, transformCoinGeckoInfo,
   transformCoinGeckoToken, transformSolanaMint, transformTopHolders,
-} from '../src/lib.mjs';
+} from './lib.mjs';
 
 const USDC = 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v';
 

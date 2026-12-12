@@ -10,7 +10,7 @@ Paste a mint address and the app combines:
 
 > Educational risk signals only. This is not financial advice and a high score never guarantees a token is safe.
 
-![Architecture](assets/architecture.svg)
+![Architecture](architecture.svg)
 
 ## Why this fits “long-tail consumer apps”
 
@@ -91,12 +91,12 @@ The server includes a 60-second per-mint cache, basic per-IP rate limiting, secu
 
 ```text
 server.mjs          HTTP server, /api/check, /api/health, static files
-src/lib.mjs         Address validation, response transforms, transparent scoring
-src/services.mjs    CoinGecko + Solana RPC clients (server-side keys only)
-public/             Accessible mobile-first UI (no framework, no build step)
-test/               node:test unit tests
-docs/DEMO_SCRIPT.md ≤3-minute demo video script
-assets/             Architecture diagram + screenshots
+lib.mjs         Address validation, response transforms, transparent scoring
+services.mjs    CoinGecko + Solana RPC clients (server-side keys only)
+index.html, app.js, styles.css  Accessible mobile-first UI (no framework, no build step)
+lib.test.mjs        node:test unit tests
+DEMO_SCRIPT.md ≤3-minute demo video script
+*.png, *.svg        Architecture diagram + screenshots
 ```
 
 ## Limitations
@@ -111,11 +111,11 @@ assets/             Architecture diagram + screenshots
 
 Local captures (the result capture intentionally shows honest no-key mode; replace it with a keyed, deployed capture before submitting):
 
-![Home](assets/screenshot-home.png)
+![Home](screenshot-home.png)
 
-![Result in no-key mode](assets/screenshot-result-no-key.png)
+![Result in no-key mode](screenshot-result-no-key.png)
 
-![Mobile](assets/screenshot-mobile.png)
+![Mobile](screenshot-mobile.png)
 
 ## License
 
